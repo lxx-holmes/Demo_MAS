@@ -1,0 +1,41 @@
+# ==============================================================================
+# Financial Multi-Agent System Requirements
+# ==============================================================================
+
+# Core LangChain Framework
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-openai>=0.1.0
+langchain-community>=0.1.0
+
+# LangGraph for Agent Workflows
+langgraph>=0.0.55
+
+# OpenAI API
+openai>=1.0.0
+
+# Database Connections
+pymysql>=1.0.2
+sqlite3  # Built-in Python module, no installation needed
+
+# Machine Learning and Embeddings
+sentence-transformers>=2.2.0
+torch>=1.9.0
+transformers>=4.21.0
+numpy>=1.21.0
+
+# Stock Data and News Analysis
+yfinance>=0.2.28
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+pandas>=2.0.0
+python-dateutil>=2.8.2
+tqdm>=4.66.0
+
+# Environment and Configuration
+python-dotenv>=1.0.0
+typing-extensions>=4.0.0
+
+# Utilities
+re  # Built-in Python module, no installation needed
+json  # Built-in Python module, no installation needed

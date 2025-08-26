@@ -1,0 +1,7 @@
+langchain
+openai
+yfinance
+beautifulsoup4
+requests
+tqdm
+python-dateutil
